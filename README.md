@@ -73,4 +73,4 @@ Zenda/
 
 ## Autor
 
-* **Jhohan Jesus Huaranga Coronado** — [@xFenixer](https://github.com/xFenixer)
+* **Jhohan Huaranga ** — [@xFenixer](https://github.com/xFenixer)
